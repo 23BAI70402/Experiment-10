@@ -1,0 +1,37 @@
+Technology Used:
+
+Built using Node.js.
+
+Uses the readline module for handling user input/output in the terminal.
+
+Stores employees in an in-memory array (no database).
+
+Features:
+
+Add Employee: Enter an employee’s ID and name. Duplicate IDs are not allowed.
+
+List Employees: Displays a list of all employees with their ID and name.
+
+Remove Employee: Removes an employee by entering their ID. If the ID does not exist, it shows an error.
+
+Exit: Closes the program gracefully.
+
+Menu-Driven Interface:
+
+The program displays a main menu with options (1–4).
+
+Users select an option, and the system performs the corresponding operation.
+
+After completing an action, the menu reappears until the user chooses to exit.
+
+Error Handling:
+
+Prevents adding duplicate Employee IDs.
+
+Displays appropriate messages for invalid menu options or non-existing employees.
+
+Use Case:
+
+Ideal for beginners learning Node.js, CLI applications, and array manipulation.
+
+Demonstrates basic CRUD operations (Create, Read, Delete) in memory.
